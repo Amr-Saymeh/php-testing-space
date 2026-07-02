@@ -2,7 +2,8 @@
 
 namespace Dev\PhpTraining\Models;
 use Dev\PhpTraining\Traits\Logger;
-class Book {
+use Dev\PhpTraining\Interfaces\Printable;
+class Book implements Printable {
     private $title;
     private $author;
 
@@ -19,7 +20,7 @@ class Book {
         return $this->author;
     }
 
-    public function displayInfo() {
+    public function print() {
         echo "Title: " . $this->title . ", Author: " . $this->author;
     }
 }

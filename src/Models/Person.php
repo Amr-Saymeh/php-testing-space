@@ -2,7 +2,8 @@
 
 namespace Dev\PhpTraining\Models;
 use Dev\PhpTraining\Traits\Logger;
-abstract class Person {
+use Dev\PhpTraining\Interfaces\Printable;
+abstract class Person implements Printable {
     private $name;
     private $id;
 
@@ -20,5 +21,8 @@ abstract class Person {
     }
     public function speak() {
         echo "Hello, my name is " . $this->getName() . " and my ID is " . $this->getId() . ".";
+    }
+    public function print() {
+        echo "Name: " . $this->getName() . ", ID: " . $this->getId();
     }
 }
