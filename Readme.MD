@@ -27,4 +27,3 @@ composer dump-autoload
 php index.php
 ```
 
-adding text to test
