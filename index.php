@@ -7,3 +7,5 @@ use Dev\PhpTraining\Models\Person;
 
 $ahmed = new Student("Ahmed", 1);
 $ahmed->speak();
+$book1 = new Book("Tester's Guide", "Abdullah");
+$ahmed->borrowBook($book1);

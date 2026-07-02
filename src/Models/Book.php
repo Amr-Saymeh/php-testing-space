@@ -1,3 +1,7 @@
+<?php
+
+namespace Dev\PhpTraining\Models;
+use Dev\PhpTraining\Traits\Logger;
 class Book {
     private $title;
     private $author;
@@ -5,6 +9,7 @@ class Book {
     public function __construct($title, $author) {
         $this->title = $title;
         $this->author = $author;
+        Logger::log("Book created: " . $this->title . " by " . $this->author);
     }
         public function getTitle() {
         return $this->title;
