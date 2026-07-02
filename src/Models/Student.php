@@ -1,3 +1,7 @@
+<?php
+
+namespace Dev\PhpTraining\Models;
+use Dev\PhpTraining\Models\Book;
 class Student {
     private $name;
     private $id;
@@ -7,10 +11,10 @@ class Student {
         $this->id = $id;
     }
 
-    public function borrowBook($book) {
+    public function borrowBook(Book $book) {
         echo $this->name . " has borrowed the book titled '" . $book->getTitle() . "' by " . $book->getAuthor() . ".";
     }
-    public function returnBook($book) {
+    public function returnBook(Book $book) {
         echo $this->name . " has returned the book titled '" . $book->getTitle() . "' by " . $book->getAuthor() . ".";
     }
 }
