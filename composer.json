@@ -1,0 +1,15 @@
+{
+    "name": "dev/php-training",
+    "autoload": {
+        "psr-4": {
+            "Dev\\PhpTraining\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Amr-Saymeh",
+            "email": "s12323561@stu.najah.edu"
+        }
+    ],
+    "require": {}
+}
