@@ -10,10 +10,16 @@ class Student extends Person {
     }
 
     public function borrowBook(Book $book) {
+        if (!$book->isAvailable) {
+            Logger::log("The book titled '" . $book->getTitle() . "is currently not available for borrowing.");
+            return;
+        }
         Logger::log("Student " . $this->getName() . " borrowed the book titled '" . $book->getTitle() . "' by " . $book->getAuthor() . ".");
+        $book->isAvailable = false;
     }
 
     public function returnBook(Book $book) {
         Logger::log("Student " . $this->getName() . " has returned the book titled '" . $book->getTitle() . "' by " . $book->getAuthor() . ".");
+        $book->isAvailable = true;
     }
 }

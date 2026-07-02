@@ -20,9 +20,9 @@ abstract class Person implements Printable {
         return $this->id;
     }
     public function speak() {
-        echo "Hello, my name is " . $this->getName() . " and my ID is " . $this->getId() . ".";
+        echo "\nHello, my name is " . $this->getName() . " and my ID is " . $this->getId() . ".";
     }
     public function print() {
-        echo "Name: " . $this->getName() . ", ID: " . $this->getId();
+        echo "\nName: " . $this->getName() . ", ID: " . $this->getId();
     }
 }

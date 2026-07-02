@@ -6,6 +6,9 @@ use Dev\PhpTraining\Models\Loan;
 use Dev\PhpTraining\Models\Person;
 
 $ahmed = new Student("Ahmed", 1);
-$ahmed->speak();
+$amr = new Student("Amr", 2);
 $book1 = new Book("Tester's Guide", "Abdullah");
 $ahmed->borrowBook($book1);
+$amr->borrowBook($book1);
+$ahmed->returnBook($book1);
+$amr->borrowBook($book1);

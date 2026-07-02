@@ -6,6 +6,7 @@ use Dev\PhpTraining\Interfaces\Printable;
 class Book implements Printable {
     private $title;
     private $author;
+    public $isAvailable = true;
 
     public function __construct($title, $author) {
         $this->title = $title;
